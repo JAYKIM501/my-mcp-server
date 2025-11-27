@@ -3,11 +3,14 @@
     "version": "1.0.0",
     "main": "index.js",
     "type": "module",
+    "module": "src/index.ts",
     "bin": {
         "mcp-server": "./build/index.js"
     },
     "scripts": {
-        "build": "tsc",
+        "build": "npx smithery build",
+        "dev": "npx smithery dev",
+        "build:tsc": "tsc",
         "inspector": "npx @modelcontextprotocol/inspector node build/index.js"
     },
     "files": [
@@ -24,6 +27,7 @@
     },
     "devDependencies": {
         "@modelcontextprotocol/inspector": "^0.14.0",
+        "@smithery/cli": "^1.6.3",
         "@types/node": "^24.5.2",
         "typescript": "^5.9.2"
     }
